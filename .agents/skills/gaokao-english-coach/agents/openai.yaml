@@ -1,0 +1,4 @@
+interface:
+  display_name: "高考英语 AI 私人教练"
+  short_description: "生成与批改自适应高考英语训练并维护长期学习档案"
+  default_prompt: "使用 $gaokao-english-coach 生成今天的高考英语训练。"
